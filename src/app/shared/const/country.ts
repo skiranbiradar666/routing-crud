@@ -1,0 +1,31 @@
+import { ICountry } from "../model/country";
+
+
+
+export const COUNTRIES_META_DATA: Array<ICountry> = [
+  { country: 'India' },
+  { country: 'United States' },
+  { country: 'United Kingdom' },
+  { country: 'Canada' },
+  { country: 'Australia' },
+  { country: 'Germany' },
+  { country: 'France' },
+  { country: 'Italy' },
+  { country: 'Spain' },
+//   { country: 'Netherlands' },
+//   { country: 'Brazil' },
+//   { country: 'Argentina' },
+//   { country: 'Mexico' },
+//   { country: 'Japan' },
+//   { country: 'China' },
+//   { country: 'South Korea' },
+//   { country: 'Indonesia' },
+//   { country: 'Thailand' },
+//   { country: 'Singapore' },
+//   { country: 'South Africa' },
+//   { country: 'Egypt' },
+//   { country: 'Nigeria' },
+//   { country: 'UAE' },
+//   { country: 'Saudi Arabia' },
+//   { country: 'New Zealand' }
+];
